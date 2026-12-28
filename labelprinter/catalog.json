@@ -1,0 +1,3882 @@
+{
+"labels": [
+{
+"id": "30252",
+"kind": "label",
+"name": "Address",
+"group": "Address",
+"size": "1-1/8 x 3-1/2",
+"media": "w79h252",
+"page": [
+78.96,
+252.0
+],
+"area": [
+4.32,
+16.56,
+71.76,
+231.12
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"30251",
+"2050768",
+"2050766",
+"1983173"
+],
+"count": 350
+},
+{
+"id": "30320",
+"kind": "label",
+"name": "Address",
+"group": "Address",
+"size": "1-1/8 x 3-1/2",
+"media": "w79h252.1",
+"page": [
+78.96,
+252.0
+],
+"area": [
+4.32,
+16.56,
+71.76,
+231.12
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 260
+},
+{
+"id": "30253",
+"kind": "label",
+"name": "Address, two across",
+"group": "Address",
+"size": "1-1/8 x 3-1/2, 2-up",
+"media": "w167h252",
+"page": [
+166.32,
+252.0
+],
+"area": [
+4.08,
+16.32,
+159.36,
+231.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 700,
+"zones": [
+{
+"r": [
+0,
+0,
+80,
+252
+],
+"name": "Label 1"
+},
+{
+"r": [
+86.32,
+0,
+80,
+252
+],
+"name": "Label 2"
+}
+],
+"estimated": true
+},
+{
+"id": "30254",
+"kind": "label",
+"name": "Address, clear",
+"group": "Address",
+"size": "1-1/8 x 3-1/2",
+"media": "w79h252",
+"page": [
+78.96,
+252.0
+],
+"area": [
+4.32,
+16.56,
+71.76,
+231.12
+],
+"colour": "clear",
+"ink": "black",
+"source": "L",
+"note": "",
+"alt": [],
+"count": 130
+},
+{
+"id": "30255",
+"kind": "label",
+"name": "Address, yellow",
+"group": "Address",
+"size": "1-1/8 x 3-1/2",
+"media": "w79h252",
+"page": [
+78.96,
+252.0
+],
+"area": [
+4.32,
+16.56,
+71.76,
+231.12
+],
+"colour": "yellow",
+"ink": "black",
+"source": "L",
+"note": "",
+"alt": [],
+"count": 130
+},
+{
+"id": "30341",
+"kind": "label",
+"name": "Address, blue",
+"group": "Address",
+"size": "1-1/8 x 3-1/2",
+"media": "w79h252",
+"page": [
+78.96,
+252.0
+],
+"area": [
+4.32,
+16.56,
+71.76,
+231.12
+],
+"colour": "blue",
+"ink": "black",
+"source": "L",
+"note": "",
+"alt": [],
+"count": 130
+},
+{
+"id": "30342",
+"kind": "label",
+"name": "Address, peach",
+"group": "Address",
+"size": "1-1/8 x 3-1/2",
+"media": "w79h252",
+"page": [
+78.96,
+252.0
+],
+"area": [
+4.32,
+16.56,
+71.76,
+231.12
+],
+"colour": "peach",
+"ink": "black",
+"source": "L",
+"note": "",
+"alt": [],
+"count": 130
+},
+{
+"id": "30343",
+"kind": "label",
+"name": "Address, lavender",
+"group": "Address",
+"size": "1-1/8 x 3-1/2",
+"media": "w79h252",
+"page": [
+78.96,
+252.0
+],
+"area": [
+4.32,
+16.56,
+71.76,
+231.12
+],
+"colour": "lavender",
+"ink": "black",
+"source": "L",
+"note": "",
+"alt": [],
+"count": 130
+},
+{
+"id": "30321",
+"kind": "label",
+"name": "Large address",
+"group": "Address",
+"size": "1-4/10 x 3-1/2",
+"media": "w102h252",
+"page": [
+101.28,
+251.04
+],
+"area": [
+4.32,
+16.08,
+94.08,
+230.64
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"1983172"
+],
+"count": 260
+},
+{
+"id": "30330",
+"kind": "label",
+"name": "Return address",
+"group": "Address",
+"size": "3/4 x 2",
+"media": "w54h144.1",
+"page": [
+54.0,
+144.0
+],
+"area": [
+4.08,
+16.32,
+47.04,
+123.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": []
+},
+{
+"id": "99010",
+"kind": "label",
+"name": "Standard address (Europe)",
+"group": "Address",
+"size": "28 x 89 mm",
+"media": "w79h252.2",
+"page": [
+78.96,
+252.0
+],
+"area": [
+4.32,
+16.56,
+71.76,
+231.12
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722370",
+"S0722360",
+"2093091"
+]
+},
+{
+"id": "S0722380",
+"kind": "label",
+"name": "Address, assorted colors (Europe)",
+"group": "Address",
+"size": "28 x 89 mm",
+"media": "w79h252.2",
+"page": [
+78.96,
+252.0
+],
+"area": [
+4.32,
+16.56,
+71.76,
+231.12
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Sold in mixed colors.",
+"alt": [
+"99011"
+]
+},
+{
+"id": "99012",
+"kind": "label",
+"name": "Large address (Europe)",
+"group": "Address",
+"size": "36 x 89 mm",
+"media": "w102h252.1",
+"page": [
+101.28,
+251.04
+],
+"area": [
+4.32,
+16.08,
+94.08,
+230.64
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722400",
+"S0722390",
+"2093093"
+]
+},
+{
+"id": "99013",
+"kind": "label",
+"name": "Large address, clear (Europe)",
+"group": "Address",
+"size": "36 x 89 mm",
+"media": "w102h252.1",
+"page": [
+101.28,
+251.04
+],
+"area": [
+4.32,
+16.08,
+94.08,
+230.64
+],
+"colour": "clear",
+"ink": "black",
+"source": "L",
+"note": "",
+"alt": [
+"S0722410"
+]
+},
+{
+"id": "11352",
+"kind": "label",
+"name": "Return address (Europe)",
+"group": "Address",
+"size": "25 x 54 mm",
+"media": "w72h154",
+"page": [
+72.0,
+153.12
+],
+"area": [
+4.08,
+6.48,
+65.04,
+142.32
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722520",
+"2177563",
+"2177564"
+]
+},
+{
+"id": "30256",
+"kind": "label",
+"name": "Large shipping",
+"group": "Shipping",
+"size": "2-5/16 x 4",
+"media": "w167h288",
+"page": [
+166.56,
+288.0
+],
+"area": [
+4.08,
+16.8,
+159.6,
+266.88
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"1763982",
+"2050765"
+],
+"count": 300
+},
+{
+"id": "30323",
+"kind": "label",
+"name": "Shipping",
+"group": "Shipping",
+"size": "2-1/8 x 4",
+"media": "w154h286",
+"page": [
+153.12,
+285.84
+],
+"area": [
+4.32,
+15.36,
+145.92,
+266.16
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 220
+},
+{
+"id": "30269",
+"kind": "label",
+"name": "Large shipping, clear",
+"group": "Shipping",
+"size": "2-5/16 x 4",
+"media": "w167h288",
+"page": [
+166.56,
+288.0
+],
+"area": [
+4.08,
+16.8,
+159.6,
+266.88
+],
+"colour": "clear",
+"ink": "black",
+"source": "L",
+"note": "",
+"alt": [],
+"count": 300
+},
+{
+"id": "30344",
+"kind": "label",
+"name": "Large shipping, red border",
+"group": "Shipping",
+"size": "2-5/16 x 4",
+"media": "w167h288",
+"page": [
+166.56,
+288.0
+],
+"area": [
+4.08,
+16.8,
+159.6,
+266.88
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Has a red border printed on it already.",
+"alt": [],
+"count": 300
+},
+{
+"id": "99014",
+"kind": "label",
+"name": "Shipping / name badge (Europe)",
+"group": "Shipping",
+"size": "54 x 101 mm",
+"media": "w154h286.2",
+"page": [
+153.12,
+285.84
+],
+"area": [
+4.32,
+15.36,
+145.92,
+266.16
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722430",
+"S0722420",
+"2093092",
+"2133399",
+"2133400"
+]
+},
+{
+"id": "30332",
+"kind": "label",
+"name": "Square, 1 inch",
+"group": "Multi-purpose",
+"size": "1 x 1",
+"media": "w72h72.1",
+"page": [
+72.0,
+72.0
+],
+"area": [
+4.08,
+7.2,
+65.04,
+60.48
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0929120"
+],
+"count": 750
+},
+{
+"id": "30333",
+"kind": "label",
+"name": "Small, two across",
+"group": "Multi-purpose",
+"size": "1/2 x 1, 2-up",
+"media": "w72h72.2",
+"page": [
+72.0,
+72.0
+],
+"area": [
+4.08,
+6.72,
+65.04,
+60.96
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 1000,
+"zones": [
+{
+"r": [
+0,
+0,
+35.7,
+72
+],
+"name": "Label 1"
+},
+{
+"r": [
+36.3,
+0,
+35.7,
+72
+],
+"name": "Label 2"
+}
+],
+"estimated": true
+},
+{
+"id": "30334",
+"kind": "label",
+"name": "Medium",
+"group": "Multi-purpose",
+"size": "2-1/4 x 1-1/4",
+"media": "w162h90.1",
+"page": [
+162.0,
+90.0
+],
+"area": [
+2.88,
+4.32,
+156.24,
+81.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 1000
+},
+{
+"id": "30335",
+"kind": "label",
+"name": "Tiny squares, four up",
+"group": "Multi-purpose",
+"size": "1/2 x 1/2, 4-up",
+"media": "w73h86",
+"page": [
+72.96,
+85.44
+],
+"area": [
+0.0,
+4.32,
+70.08,
+76.8
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 3000,
+"zones": [
+{
+"r": [
+0,
+3.4,
+36,
+36
+],
+"name": "Label 1"
+},
+{
+"r": [
+36.96,
+3.4,
+36,
+36
+],
+"name": "Label 2"
+},
+{
+"r": [
+0,
+46.1,
+36,
+36
+],
+"name": "Label 3"
+},
+{
+"r": [
+36.96,
+46.1,
+36,
+36
+],
+"name": "Label 4"
+}
+],
+"estimated": true
+},
+{
+"id": "30336",
+"kind": "label",
+"name": "Small",
+"group": "Multi-purpose",
+"size": "1 x 2-1/8",
+"media": "w72h154.1",
+"page": [
+72.0,
+153.12
+],
+"area": [
+4.08,
+6.48,
+65.04,
+142.32
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 500
+},
+{
+"id": "30345",
+"kind": "label",
+"name": "Multi-purpose",
+"group": "Multi-purpose",
+"size": "3/4 x 2-1/2",
+"media": "w54h180",
+"page": [
+54.0,
+180.0
+],
+"area": [
+4.08,
+16.32,
+47.04,
+159.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": []
+},
+{
+"id": "30348",
+"kind": "label",
+"name": "Multi-purpose",
+"group": "Multi-purpose",
+"size": "9/10 x 1-1/4",
+"media": "w65h90",
+"page": [
+64.8,
+90.0
+],
+"area": [
+5.04,
+16.32,
+56.88,
+69.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": []
+},
+{
+"id": "30324",
+"kind": "label",
+"name": "Diskette / large multi-purpose",
+"group": "Multi-purpose",
+"size": "2-1/8 x 2-3/4",
+"media": "w154h198.1",
+"page": [
+153.12,
+198.0
+],
+"area": [
+2.88,
+15.84,
+147.36,
+177.84
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 320
+},
+{
+"id": "30258",
+"kind": "label",
+"name": "Diskette / large multi-purpose",
+"group": "Multi-purpose",
+"size": "2-1/8 x 2-3/4",
+"media": "w154h198",
+"page": [
+153.12,
+198.0
+],
+"area": [
+4.08,
+15.84,
+146.16,
+177.84
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"30331"
+],
+"count": 400
+},
+{
+"id": "30370",
+"kind": "label",
+"name": "Zip disk / multi-purpose",
+"group": "Multi-purpose",
+"size": "2 x 2-5/16",
+"media": "w144h169",
+"page": [
+144.0,
+168.72
+],
+"area": [
+4.32,
+15.84,
+136.8,
+148.56
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Removable adhesive.",
+"alt": [],
+"count": 250
+},
+{
+"id": "11353",
+"kind": "label",
+"name": "Small, two across (Europe)",
+"group": "Multi-purpose",
+"size": "13 x 25 mm, 2-up",
+"media": "w72h72",
+"page": [
+72.0,
+72.0
+],
+"area": [
+4.08,
+6.72,
+65.04,
+60.96
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722530"
+],
+"zones": [
+{
+"r": [
+0,
+0,
+35.7,
+72
+],
+"name": "Label 1"
+},
+{
+"r": [
+36.3,
+0,
+35.7,
+72
+],
+"name": "Label 2"
+}
+],
+"estimated": true
+},
+{
+"id": "11354",
+"kind": "label",
+"name": "Medium (Europe)",
+"group": "Multi-purpose",
+"size": "57 x 32 mm",
+"media": "w162h90",
+"page": [
+162.0,
+90.0
+],
+"area": [
+2.88,
+4.32,
+156.24,
+81.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722540",
+"2093094",
+"2093095"
+]
+},
+{
+"id": "11355",
+"kind": "label",
+"name": "Multi-purpose (Europe)",
+"group": "Multi-purpose",
+"size": "19 x 51 mm",
+"media": "w54h144",
+"page": [
+54.0,
+144.0
+],
+"area": [
+4.08,
+16.32,
+47.04,
+123.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722550"
+]
+},
+{
+"id": "99015",
+"kind": "label",
+"name": "Large multi-purpose (Europe)",
+"group": "Multi-purpose",
+"size": "54 x 70 mm",
+"media": "w154h198.2",
+"page": [
+153.12,
+198.0
+],
+"area": [
+2.88,
+15.84,
+147.36,
+177.84
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722440"
+]
+},
+{
+"id": "1738595",
+"kind": "label",
+"name": "Barcode / file",
+"group": "Barcode and library",
+"size": "3/4 x 2-1/2",
+"media": "w54h180",
+"page": [
+54.0,
+180.0
+],
+"area": [
+4.08,
+16.32,
+47.04,
+159.36
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "",
+"alt": []
+},
+{
+"id": "30346",
+"kind": "label",
+"name": "Library barcode",
+"group": "Barcode and library",
+"size": "1/2 x 1-7/8",
+"media": "w36h136",
+"page": [
+36.0,
+135.12
+],
+"area": [
+4.08,
+16.32,
+29.04,
+114.48
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": []
+},
+{
+"id": "30347",
+"kind": "label",
+"name": "Book spine",
+"group": "Barcode and library",
+"size": "1 x 1-1/2",
+"media": "w72h108",
+"page": [
+72.0,
+108.0
+],
+"area": [
+4.08,
+16.32,
+65.04,
+87.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 750
+},
+{
+"id": "30327",
+"kind": "label",
+"name": "File folder",
+"group": "File folders",
+"size": "9/16 x 3-7/16",
+"media": "w57h248",
+"page": [
+56.4,
+247.44
+],
+"area": [
+0.0,
+15.84,
+53.52,
+227.28
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"2050812"
+],
+"count": 130
+},
+{
+"id": "30277",
+"kind": "label",
+"name": "File folder, two across",
+"group": "File folders",
+"size": "9/16 x 3-7/16, 2-up",
+"media": "w82h248",
+"page": [
+81.12,
+247.44
+],
+"area": [
+4.32,
+14.4,
+73.92,
+228.72
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 260,
+"zones": [
+{
+"r": [
+0,
+0,
+40.2,
+247.44
+],
+"name": "Label 1"
+},
+{
+"r": [
+40.92,
+0,
+40.2,
+247.44
+],
+"name": "Label 2"
+}
+],
+"estimated": true
+},
+{
+"id": "30275",
+"kind": "label",
+"name": "File folder, blue stripe, two across",
+"group": "File folders",
+"size": "9/16 x 3-7/16, 2-up",
+"media": "w82h248",
+"page": [
+81.12,
+247.44
+],
+"area": [
+4.32,
+14.4,
+73.92,
+228.72
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Has a blue stripe printed on it already.",
+"alt": [],
+"count": 260,
+"zones": [
+{
+"r": [
+0,
+0,
+40.2,
+247.44
+],
+"name": "Label 1"
+},
+{
+"r": [
+40.92,
+0,
+40.2,
+247.44
+],
+"name": "Label 2"
+}
+],
+"estimated": true
+},
+{
+"id": "30276",
+"kind": "label",
+"name": "File folder, red stripe, two across",
+"group": "File folders",
+"size": "9/16 x 3-7/16, 2-up",
+"media": "w82h248",
+"page": [
+81.12,
+247.44
+],
+"area": [
+4.32,
+14.4,
+73.92,
+228.72
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Has a red stripe printed on it already.",
+"alt": [],
+"count": 260,
+"zones": [
+{
+"r": [
+0,
+0,
+40.2,
+247.44
+],
+"name": "Label 1"
+},
+{
+"r": [
+40.92,
+0,
+40.2,
+247.44
+],
+"name": "Label 2"
+}
+],
+"estimated": true
+},
+{
+"id": "30376",
+"kind": "label",
+"name": "Hanging file insert",
+"group": "File folders",
+"size": "9/16 x 2",
+"media": "w80h144",
+"page": [
+79.2,
+144.0
+],
+"area": [
+8.64,
+22.56,
+67.68,
+117.12
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Card stock, no adhesive. The driver treats it as 1.1 in wide, so check a first print.",
+"alt": [],
+"count": 260
+},
+{
+"id": "99017",
+"kind": "label",
+"name": "Suspension file (Europe)",
+"group": "File folders",
+"size": "12 x 50 mm",
+"media": "w36h144",
+"page": [
+36.0,
+144.0
+],
+"area": [
+2.88,
+16.08,
+30.24,
+123.6
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722460"
+]
+},
+{
+"id": "99018",
+"kind": "label",
+"name": "Lever arch, small (Europe)",
+"group": "File folders",
+"size": "38 x 190 mm",
+"media": "w108h539",
+"page": [
+107.76,
+538.56
+],
+"area": [
+4.08,
+15.84,
+100.8,
+518.4
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722470"
+]
+},
+{
+"id": "99019",
+"kind": "label",
+"name": "Lever arch, large (Europe)",
+"group": "File folders",
+"size": "59 x 190 mm",
+"media": "w167h539",
+"page": [
+166.56,
+538.56
+],
+"area": [
+4.08,
+15.84,
+159.6,
+518.4
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722480"
+]
+},
+{
+"id": "30857",
+"kind": "label",
+"name": "Name badge",
+"group": "Badges and cards",
+"size": "2-1/4 x 4",
+"media": "w167h288.2",
+"page": [
+166.56,
+288.0
+],
+"area": [
+4.08,
+16.8,
+159.6,
+266.88
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"1760756"
+],
+"count": 250
+},
+{
+"id": "30364",
+"kind": "label",
+"name": "Visitor badge",
+"group": "Badges and cards",
+"size": "2-5/16 x 4",
+"media": "w167h288.1",
+"page": [
+166.56,
+288.0
+],
+"area": [
+4.08,
+16.8,
+159.6,
+266.88
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Has VISITOR printed on it already.",
+"alt": [],
+"count": 300
+},
+{
+"id": "30365",
+"kind": "label",
+"name": "Name badge card",
+"group": "Badges and cards",
+"size": "2-1/4 x 3-1/2",
+"media": "w168h252",
+"page": [
+167.04,
+252.0
+],
+"area": [
+0.0,
+26.88,
+161.28,
+220.8
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Card stock, no adhesive.",
+"alt": [
+"30360"
+],
+"count": 300
+},
+{
+"id": "30856",
+"kind": "label",
+"name": "Large badge card, clip hole",
+"group": "Badges and cards",
+"size": "2-7/16 x 4-3/16",
+"media": "w176h292",
+"page": [
+175.44,
+291.6
+],
+"area": [
+0.0,
+26.88,
+161.28,
+260.4
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Card stock with a slot for a clip. Dymo doesn't publish where the slot is.",
+"alt": [],
+"count": 250
+},
+{
+"id": "30374",
+"kind": "label",
+"name": "Appointment / business card",
+"group": "Badges and cards",
+"size": "2 x 3-1/2",
+"media": "w144h252",
+"page": [
+144.0,
+252.0
+],
+"area": [
+8.64,
+26.88,
+132.48,
+220.8
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Card stock, no adhesive.",
+"alt": [
+"S0929100"
+],
+"count": 300
+},
+{
+"id": "11356",
+"kind": "label",
+"name": "Small name badge (Europe)",
+"group": "Badges and cards",
+"size": "41 x 89 mm",
+"media": "w118h252",
+"page": [
+117.12,
+252.0
+],
+"area": [
+4.08,
+16.56,
+110.16,
+231.12
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"S0722560"
+]
+},
+{
+"id": "30299",
+"kind": "label",
+"name": "Jewelry tag, barbell",
+"group": "Price tags",
+"size": "3/8 x 3/4 ends, 2-up",
+"media": "w154h64.1",
+"page": [
+153.6,
+63.12
+],
+"area": [
+0.0,
+4.32,
+150.72,
+54.48
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Each tag folds around and shows two printed ends.",
+"alt": [],
+"count": 1500,
+"zones": [
+{
+"r": [
+0,
+2.3000000000000007,
+54,
+27
+],
+"name": "Tag 1, end A"
+},
+{
+"r": [
+99.6,
+2.3000000000000007,
+54,
+27
+],
+"name": "Tag 1, end B"
+},
+{
+"r": [
+0,
+33.8,
+54,
+27
+],
+"name": "Tag 2, end A"
+},
+{
+"r": [
+99.6,
+33.8,
+54,
+27
+],
+"name": "Tag 2, end B"
+}
+],
+"outline": [
+{
+"t": "poly",
+"p": [
+[
+0,
+2.3000000000000007
+],
+[
+54,
+2.3000000000000007
+],
+[
+54,
+11.3
+],
+[
+99.6,
+11.3
+],
+[
+99.6,
+2.3000000000000007
+],
+[
+153.6,
+2.3000000000000007
+],
+[
+153.6,
+29.3
+],
+[
+99.6,
+29.3
+],
+[
+99.6,
+20.3
+],
+[
+54,
+20.3
+],
+[
+54,
+29.3
+],
+[
+0,
+29.3
+]
+]
+},
+{
+"t": "poly",
+"p": [
+[
+0,
+33.8
+],
+[
+54,
+33.8
+],
+[
+54,
+42.8
+],
+[
+99.6,
+42.8
+],
+[
+99.6,
+33.8
+],
+[
+153.6,
+33.8
+],
+[
+153.6,
+60.8
+],
+[
+99.6,
+60.8
+],
+[
+99.6,
+51.8
+],
+[
+54,
+51.8
+],
+[
+54,
+60.8
+],
+[
+0,
+60.8
+]
+]
+}
+],
+"estimated": true
+},
+{
+"id": "30373",
+"kind": "label",
+"name": "Price tag, rat tail",
+"group": "Price tags",
+"size": "15/16 x 7/8 plus tail",
+"media": "w71h144",
+"page": [
+70.32,
+144.0
+],
+"area": [
+0.0,
+4.32,
+67.44,
+54.24
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Only the wide end prints. The tail wraps around.",
+"alt": [],
+"count": 400,
+"zones": [
+{
+"r": [
+0,
+0,
+70.3,
+63
+],
+"name": "Tag"
+}
+],
+"outline": [
+{
+"t": "poly",
+"p": [
+[
+0,
+0
+],
+[
+70.3,
+0
+],
+[
+70.3,
+63
+],
+[
+44,
+63
+],
+[
+44,
+144
+],
+[
+26.3,
+144
+],
+[
+26.3,
+63
+],
+[
+0,
+63
+]
+]
+}
+],
+"estimated": true
+},
+{
+"id": "11351",
+"kind": "label",
+"name": "Jewelry tag, barbell (Europe)",
+"group": "Price tags",
+"size": "barbell, 2-up",
+"media": "w154h64",
+"page": [
+153.6,
+63.12
+],
+"area": [
+0.0,
+4.32,
+150.72,
+54.48
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Each tag folds around and shows two printed ends.",
+"alt": [],
+"zones": [
+{
+"r": [
+0,
+2.3000000000000007,
+54,
+27
+],
+"name": "Tag 1, end A"
+},
+{
+"r": [
+99.6,
+2.3000000000000007,
+54,
+27
+],
+"name": "Tag 1, end B"
+},
+{
+"r": [
+0,
+33.8,
+54,
+27
+],
+"name": "Tag 2, end A"
+},
+{
+"r": [
+99.6,
+33.8,
+54,
+27
+],
+"name": "Tag 2, end B"
+}
+],
+"outline": [
+{
+"t": "poly",
+"p": [
+[
+0,
+2.3000000000000007
+],
+[
+54,
+2.3000000000000007
+],
+[
+54,
+11.3
+],
+[
+99.6,
+11.3
+],
+[
+99.6,
+2.3000000000000007
+],
+[
+153.6,
+2.3000000000000007
+],
+[
+153.6,
+29.3
+],
+[
+99.6,
+29.3
+],
+[
+99.6,
+20.3
+],
+[
+54,
+20.3
+],
+[
+54,
+29.3
+],
+[
+0,
+29.3
+]
+]
+},
+{
+"t": "poly",
+"p": [
+[
+0,
+33.8
+],
+[
+54,
+33.8
+],
+[
+54,
+42.8
+],
+[
+99.6,
+42.8
+],
+[
+99.6,
+33.8
+],
+[
+153.6,
+33.8
+],
+[
+153.6,
+60.8
+],
+[
+99.6,
+60.8
+],
+[
+99.6,
+51.8
+],
+[
+54,
+51.8
+],
+[
+54,
+60.8
+],
+[
+0,
+60.8
+]
+]
+}
+],
+"estimated": true
+},
+{
+"id": "30854",
+"kind": "label",
+"name": "Round CD / DVD",
+"group": "Round and media",
+"size": "2-1/4 round",
+"media": "w167h188.1",
+"page": [
+166.32,
+187.2
+],
+"area": [
+4.08,
+16.8,
+157.2,
+153.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "The middle may have a hole. Dymo doesn't publish its size, so look at the label first.",
+"alt": [],
+"count": 170,
+"zones": [
+{
+"c": [
+82.7,
+93.5
+],
+"r": 81,
+"name": "Label"
+}
+],
+"outline": [
+{
+"t": "circle",
+"c": [
+82.7,
+93.5
+],
+"r": 81
+}
+]
+},
+{
+"id": "30886",
+"kind": "label",
+"name": "Round CD / DVD core",
+"group": "Round and media",
+"size": "1-1/4 round",
+"media": "w112h126",
+"page": [
+111.36,
+126.0
+],
+"area": [
+4.32,
+15.84,
+97.92,
+92.16
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "The middle may have a hole. Dymo doesn't publish its size, so look at the label first.",
+"alt": [],
+"zones": [
+{
+"c": [
+53.3,
+61.9
+],
+"r": 45,
+"name": "Label"
+}
+],
+"outline": [
+{
+"t": "circle",
+"c": [
+53.3,
+61.9
+],
+"r": 45
+}
+],
+"estimated": true
+},
+{
+"id": "14681",
+"kind": "label",
+"name": "Round CD / DVD (Europe)",
+"group": "Round and media",
+"size": "57 mm round",
+"media": "w167h188",
+"page": [
+166.32,
+187.2
+],
+"area": [
+4.08,
+16.8,
+157.2,
+153.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "The middle may have a hole. Dymo doesn't publish its size, so look at the label first.",
+"alt": [],
+"zones": [
+{
+"c": [
+82.7,
+93.5
+],
+"r": 81,
+"name": "Label"
+}
+],
+"outline": [
+{
+"t": "circle",
+"c": [
+82.7,
+93.5
+],
+"r": 81
+}
+]
+},
+{
+"id": "30326",
+"kind": "label",
+"name": "Video, top",
+"group": "Round and media",
+"size": "1-4/5 x 3-1/10",
+"media": "w131h221",
+"page": [
+130.56,
+220.56
+],
+"area": [
+4.08,
+15.84,
+123.6,
+200.4
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 150
+},
+{
+"id": "30325",
+"kind": "label",
+"name": "Video, spine",
+"group": "Round and media",
+"size": "3/4 x 5-7/8",
+"media": "w54h424",
+"page": [
+54.0,
+423.12
+],
+"area": [
+2.88,
+15.84,
+48.24,
+402.96
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 75
+},
+{
+"id": "30337",
+"kind": "label",
+"name": "Audio cassette",
+"group": "Round and media",
+"size": "1-5/8 x 3-1/2",
+"media": "w118h252.1",
+"page": [
+117.12,
+252.0
+],
+"area": [
+4.08,
+16.56,
+110.16,
+231.12
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 350
+},
+{
+"id": "30339",
+"kind": "label",
+"name": "8 mm video, two across",
+"group": "Round and media",
+"size": "3/8 x 2-13/16, 2-up",
+"media": "w54h203",
+"page": [
+54.0,
+202.56
+],
+"area": [
+4.08,
+15.84,
+47.04,
+182.4
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [],
+"count": 700,
+"zones": [
+{
+"r": [
+0,
+0,
+26.7,
+202.56
+],
+"name": "Label 1"
+},
+{
+"r": [
+27.3,
+0,
+26.7,
+202.56
+],
+"name": "Label 2"
+}
+],
+"estimated": true
+},
+{
+"id": "99016T",
+"kind": "label",
+"name": "Video, top (Europe)",
+"group": "Round and media",
+"size": "49 x 78 mm",
+"media": "w139h221",
+"page": [
+138.96,
+220.56
+],
+"area": [
+0.0,
+16.08,
+136.08,
+200.16
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"99016"
+]
+},
+{
+"id": "99016S",
+"kind": "label",
+"name": "Video, spine (Europe)",
+"group": "Round and media",
+"size": "22 x 148 mm",
+"media": "w63h419",
+"page": [
+62.4,
+418.56
+],
+"area": [
+0.0,
+16.32,
+59.52,
+397.92
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "",
+"alt": [
+"99016"
+]
+},
+{
+"id": "30383",
+"kind": "label",
+"name": "Postage, three part",
+"group": "Postage",
+"size": "2-1/4 x 7",
+"media": "w162h504",
+"page": [
+162.0,
+504.0
+],
+"area": [
+4.08,
+15.84,
+155.04,
+483.84
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Dymo doesn't publish where the parts divide, so check a first print.",
+"alt": []
+},
+{
+"id": "30384",
+"kind": "label",
+"name": "Postage, two part",
+"group": "Postage",
+"size": "2-5/16 x 7-1/2",
+"media": "w167h540",
+"page": [
+166.56,
+540.0
+],
+"area": [
+4.08,
+15.84,
+159.6,
+519.84
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Dymo doesn't publish where the parts divide, so check a first print.",
+"alt": [],
+"count": 150
+},
+{
+"id": "30387",
+"kind": "label",
+"name": "Postage, confirmation",
+"group": "Postage",
+"size": "2-5/16 x 10-1/2",
+"media": "w167h756",
+"page": [
+166.56,
+756.0
+],
+"area": [
+4.08,
+15.84,
+159.6,
+735.84
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "Dymo doesn't publish where the parts divide, so check a first print.",
+"alt": [],
+"count": 100
+},
+{
+"id": "30915",
+"kind": "label",
+"name": "Postage stamp",
+"group": "Postage",
+"size": "1-5/8 x 1-1/4",
+"media": null,
+"page": [
+117.0,
+90.0
+],
+"area": [
+4.2,
+16.6,
+109.9,
+69.08
+],
+"colour": "white",
+"ink": "black",
+"source": "O",
+"note": "Not in Dymo's driver. The size is from sellers' listings, so check a first print.",
+"alt": []
+},
+{
+"id": "30270",
+"kind": "label",
+"name": "Continuous roll",
+"group": "Continuous",
+"size": "2-1/4 x any length",
+"media": "w154h792",
+"page": [
+162.0,
+792.0
+],
+"area": [
+4.32,
+16.32,
+145.92,
+771.36
+],
+"colour": "white",
+"ink": "black",
+"source": "D",
+"note": "One long roll with no gaps. You choose the length and tear it off.",
+"alt": [],
+"count": 1,
+"continuous": true
+},
+{
+"id": "1933081",
+"kind": "label",
+"name": "Durable",
+"group": "Durable",
+"size": "1 x 3-1/2",
+"media": null,
+"page": [
+72.0,
+252.0
+],
+"area": [
+4.2,
+16.6,
+64.9,
+231.08
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Plastic label. Dymo says its Durable labels are not recommended for the 450 Duo.",
+"alt": [
+"2112285"
+],
+"count": 350,
+"caution": true
+},
+{
+"id": "2112286",
+"kind": "label",
+"name": "Durable, square",
+"group": "Durable",
+"size": "25 x 25 mm",
+"media": "w72h72.1",
+"page": [
+72.0,
+72.0
+],
+"area": [
+4.08,
+7.2,
+65.04,
+60.48
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Plastic label. Dymo says its Durable labels are not recommended for the 450 Duo.",
+"alt": [],
+"caution": true
+},
+{
+"id": "2112283",
+"kind": "label",
+"name": "Durable",
+"group": "Durable",
+"size": "25 x 54 mm",
+"media": "w72h154.1",
+"page": [
+72.0,
+153.12
+],
+"area": [
+4.08,
+6.48,
+65.04,
+142.32
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Plastic label. Dymo says its Durable labels are not recommended for the 450 Duo.",
+"alt": [],
+"caution": true
+},
+{
+"id": "2112284",
+"kind": "label",
+"name": "Durable",
+"group": "Durable",
+"size": "19 x 64 mm",
+"media": "w54h180",
+"page": [
+54.0,
+180.0
+],
+"area": [
+4.08,
+16.32,
+47.04,
+159.36
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Plastic label. Dymo says its Durable labels are not recommended for the 450 Duo.",
+"alt": [],
+"caution": true
+},
+{
+"id": "2112289",
+"kind": "label",
+"name": "Durable",
+"group": "Durable",
+"size": "57 x 32 mm",
+"media": "w162h90.1",
+"page": [
+162.0,
+90.0
+],
+"area": [
+2.88,
+4.32,
+156.24,
+81.36
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Plastic label. Dymo says its Durable labels are not recommended for the 450 Duo.",
+"alt": [],
+"caution": true
+},
+{
+"id": "1933088",
+"kind": "label",
+"name": "Durable, large shipping",
+"group": "Durable",
+"size": "2-5/16 x 4",
+"media": "w167h288",
+"page": [
+166.56,
+288.0
+],
+"area": [
+4.08,
+16.8,
+159.6,
+266.88
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Plastic label. Dymo says its Durable labels are not recommended for the 450 Duo.",
+"alt": [
+"2112290"
+],
+"count": 300,
+"caution": true
+},
+{
+"id": "2112288",
+"kind": "label",
+"name": "Durable, lever arch",
+"group": "Durable",
+"size": "59 x 190 mm",
+"media": "w167h539",
+"page": [
+166.56,
+538.56
+],
+"area": [
+4.08,
+15.84,
+159.6,
+518.4
+],
+"colour": "white",
+"ink": "black",
+"source": "L",
+"note": "Plastic label. Dymo says its Durable labels are not recommended for the 450 Duo.",
+"alt": [],
+"caution": true
+}
+],
+"tapes": [
+{
+"id": "43613",
+"kind": "tape",
+"name": "Black on white",
+"group": "6 mm",
+"mm": 6,
+"media": "w18h252",
+"page": [
+17.6,
+null
+],
+"area": [
+1.6,
+30.0,
+14.4
+],
+"colour": "white",
+"ink": "black",
+"type": "Standard",
+"heat": 0,
+"source": "L",
+"note": "",
+"alt": [
+"S0720780"
+]
+},
+{
+"id": "43610",
+"kind": "tape",
+"name": "Black on clear",
+"group": "6 mm",
+"mm": 6,
+"media": "w18h252",
+"page": [
+17.6,
+null
+],
+"area": [
+1.6,
+30.0,
+14.4
+],
+"colour": "clear",
+"ink": "black",
+"type": "Standard",
+"heat": 0,
+"source": "L",
+"note": "",
+"alt": [
+"S0720770"
+]
+},
+{
+"id": "43618",
+"kind": "tape",
+"name": "Black on yellow",
+"group": "6 mm",
+"mm": 6,
+"media": "w18h252",
+"page": [
+17.6,
+null
+],
+"area": [
+1.6,
+30.0,
+14.4
+],
+"colour": "yellow",
+"ink": "black",
+"type": "Standard",
+"heat": 4,
+"source": "L",
+"note": "",
+"alt": [
+"S0720790"
+]
+},
+{
+"id": "40913",
+"kind": "tape",
+"name": "Black on white",
+"group": "9 mm",
+"mm": 9,
+"media": "w26h252",
+"page": [
+25.6,
+null
+],
+"area": [
+2.8,
+30.0,
+20.0
+],
+"colour": "white",
+"ink": "black",
+"type": "Standard",
+"heat": 0,
+"source": "L",
+"note": "",
+"alt": [
+"S0720680",
+"41913"
+]
+},
+{
+"id": "40910",
+"kind": "tape",
+"name": "Black on clear",
+"group": "9 mm",
+"mm": 9,
+"media": "w26h252",
+"page": [
+25.6,
+null
+],
+"area": [
+2.8,
+30.0,
+20.0
+],
+"colour": "clear",
+"ink": "black",
+"type": "Standard",
+"heat": 0,
+"source": "L",
+"note": "",
+"alt": [
+"S0720670"
+]
+},
+{
+"id": "40914",
+"kind": "tape",
+"name": "Blue on white",
+"group": "9 mm",
+"mm": 9,
+"media": "w26h252",
+"page": [
+25.6,
+null
+],
+"area": [
+2.8,
+30.0,
+20.0
+],
+"colour": "white",
+"ink": "blue",
+"type": "Standard",
+"heat": 11,
+"source": "L",
+"note": "",
+"alt": [
+"S0720690"
+]
+},
+{
+"id": "40915",
+"kind": "tape",
+"name": "Red on white",
+"group": "9 mm",
+"mm": 9,
+"media": "w26h252",
+"page": [
+25.6,
+null
+],
+"area": [
+2.8,
+30.0,
+20.0
+],
+"colour": "white",
+"ink": "red",
+"type": "Standard",
+"heat": 12,
+"source": "L",
+"note": "",
+"alt": [
+"S0720700"
+]
+},
+{
+"id": "40916",
+"kind": "tape",
+"name": "Black on blue",
+"group": "9 mm",
+"mm": 9,
+"media": "w26h252",
+"page": [
+25.6,
+null
+],
+"area": [
+2.8,
+30.0,
+20.0
+],
+"colour": "blue",
+"ink": "black",
+"type": "Standard",
+"heat": 1,
+"source": "L",
+"note": "",
+"alt": [
+"S0720710"
+]
+},
+{
+"id": "40917",
+"kind": "tape",
+"name": "Black on red",
+"group": "9 mm",
+"mm": 9,
+"media": "w26h252",
+"page": [
+25.6,
+null
+],
+"area": [
+2.8,
+30.0,
+20.0
+],
+"colour": "red",
+"ink": "black",
+"type": "Standard",
+"heat": 2,
+"source": "L",
+"note": "",
+"alt": [
+"S0720720"
+]
+},
+{
+"id": "40918",
+"kind": "tape",
+"name": "Black on yellow",
+"group": "9 mm",
+"mm": 9,
+"media": "w26h252",
+"page": [
+25.6,
+null
+],
+"area": [
+2.8,
+30.0,
+20.0
+],
+"colour": "yellow",
+"ink": "black",
+"type": "Standard",
+"heat": 4,
+"source": "L",
+"note": "",
+"alt": [
+"S0720730"
+]
+},
+{
+"id": "40919",
+"kind": "tape",
+"name": "Black on green",
+"group": "9 mm",
+"mm": 9,
+"media": "w26h252",
+"page": [
+25.6,
+null
+],
+"area": [
+2.8,
+30.0,
+20.0
+],
+"colour": "green",
+"ink": "black",
+"type": "Standard",
+"heat": 6,
+"source": "L",
+"note": "",
+"alt": [
+"S0720740"
+]
+},
+{
+"id": "45013",
+"kind": "tape",
+"name": "Black on white",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "white",
+"ink": "black",
+"type": "Standard",
+"heat": 0,
+"source": "L",
+"note": "",
+"alt": [
+"S0720530",
+"2150472",
+"2231632"
+]
+},
+{
+"id": "45010",
+"kind": "tape",
+"name": "Black on clear",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "clear",
+"ink": "black",
+"type": "Standard",
+"heat": 0,
+"source": "L",
+"note": "",
+"alt": [
+"S0720500"
+]
+},
+{
+"id": "45011",
+"kind": "tape",
+"name": "Blue on clear",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "clear",
+"ink": "blue",
+"type": "Standard",
+"heat": 11,
+"source": "L",
+"note": "",
+"alt": [
+"S0720510"
+]
+},
+{
+"id": "45012",
+"kind": "tape",
+"name": "Red on clear",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "clear",
+"ink": "red",
+"type": "Standard",
+"heat": 12,
+"source": "L",
+"note": "",
+"alt": [
+"S0720520"
+]
+},
+{
+"id": "45014",
+"kind": "tape",
+"name": "Blue on white",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "white",
+"ink": "blue",
+"type": "Standard",
+"heat": 11,
+"source": "L",
+"note": "",
+"alt": [
+"S0720540"
+]
+},
+{
+"id": "45015",
+"kind": "tape",
+"name": "Red on white",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "white",
+"ink": "red",
+"type": "Standard",
+"heat": 12,
+"source": "L",
+"note": "",
+"alt": [
+"S0720550"
+]
+},
+{
+"id": "45016",
+"kind": "tape",
+"name": "Black on blue",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "blue",
+"ink": "black",
+"type": "Standard",
+"heat": 1,
+"source": "L",
+"note": "",
+"alt": [
+"S0720560"
+]
+},
+{
+"id": "45017",
+"kind": "tape",
+"name": "Black on red",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "red",
+"ink": "black",
+"type": "Standard",
+"heat": 2,
+"source": "L",
+"note": "",
+"alt": [
+"S0720570"
+]
+},
+{
+"id": "45018",
+"kind": "tape",
+"name": "Black on yellow",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "yellow",
+"ink": "black",
+"type": "Standard",
+"heat": 4,
+"source": "L",
+"note": "",
+"alt": [
+"S0720580"
+]
+},
+{
+"id": "45019",
+"kind": "tape",
+"name": "Black on green",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "green",
+"ink": "black",
+"type": "Standard",
+"heat": 6,
+"source": "L",
+"note": "",
+"alt": [
+"S0720590"
+]
+},
+{
+"id": "45020",
+"kind": "tape",
+"name": "White on clear",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "clear",
+"ink": "white",
+"type": "Standard",
+"heat": 9,
+"source": "L",
+"note": "",
+"alt": [
+"S0720600"
+]
+},
+{
+"id": "45021",
+"kind": "tape",
+"name": "White on black",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "black",
+"ink": "white",
+"type": "Standard",
+"heat": 10,
+"source": "L",
+"note": "",
+"alt": [
+"S0720610"
+]
+},
+{
+"id": "45022",
+"kind": "tape",
+"name": "Black on silver",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "silver",
+"ink": "black",
+"type": "Standard",
+"heat": 3,
+"source": "L",
+"note": "",
+"alt": []
+},
+{
+"id": "45023",
+"kind": "tape",
+"name": "Black on gold",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "gold",
+"ink": "black",
+"type": "Standard",
+"heat": 5,
+"source": "L",
+"note": "",
+"alt": []
+},
+{
+"id": "45024",
+"kind": "tape",
+"name": "Black on fluorescent green",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "fluorescent green",
+"ink": "black",
+"type": "Standard",
+"heat": 7,
+"source": "L",
+"note": "",
+"alt": []
+},
+{
+"id": "45025",
+"kind": "tape",
+"name": "Black on fluorescent red",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "fluorescent red",
+"ink": "black",
+"type": "Standard",
+"heat": 8,
+"source": "L",
+"note": "",
+"alt": []
+},
+{
+"id": "45803",
+"kind": "tape",
+"name": "Black on white",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "white",
+"ink": "black",
+"type": "Standard",
+"heat": 0,
+"source": "L",
+"note": "",
+"alt": [
+"S0720830"
+]
+},
+{
+"id": "45800",
+"kind": "tape",
+"name": "Black on clear",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "clear",
+"ink": "black",
+"type": "Standard",
+"heat": 0,
+"source": "L",
+"note": "",
+"alt": [
+"S0720820"
+]
+},
+{
+"id": "45804",
+"kind": "tape",
+"name": "Blue on white",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "white",
+"ink": "blue",
+"type": "Standard",
+"heat": 11,
+"source": "L",
+"note": "",
+"alt": [
+"S0720840"
+]
+},
+{
+"id": "45805",
+"kind": "tape",
+"name": "Red on white",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "white",
+"ink": "red",
+"type": "Standard",
+"heat": 12,
+"source": "L",
+"note": "",
+"alt": [
+"S0720850"
+]
+},
+{
+"id": "45806",
+"kind": "tape",
+"name": "Black on blue",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "blue",
+"ink": "black",
+"type": "Standard",
+"heat": 1,
+"source": "L",
+"note": "",
+"alt": [
+"S0720860"
+]
+},
+{
+"id": "45807",
+"kind": "tape",
+"name": "Black on red",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "red",
+"ink": "black",
+"type": "Standard",
+"heat": 2,
+"source": "L",
+"note": "",
+"alt": [
+"S0720870"
+]
+},
+{
+"id": "45808",
+"kind": "tape",
+"name": "Black on yellow",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "yellow",
+"ink": "black",
+"type": "Standard",
+"heat": 4,
+"source": "L",
+"note": "",
+"alt": [
+"S0720880"
+]
+},
+{
+"id": "45809",
+"kind": "tape",
+"name": "Black on green",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "green",
+"ink": "black",
+"type": "Standard",
+"heat": 6,
+"source": "L",
+"note": "",
+"alt": [
+"S0720890"
+]
+},
+{
+"id": "45810",
+"kind": "tape",
+"name": "White on clear",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "clear",
+"ink": "white",
+"type": "Standard",
+"heat": 9,
+"source": "L",
+"note": "",
+"alt": []
+},
+{
+"id": "45811",
+"kind": "tape",
+"name": "White on black",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "black",
+"ink": "white",
+"type": "Standard",
+"heat": 10,
+"source": "L",
+"note": "",
+"alt": [
+"S0720910"
+]
+},
+{
+"id": "45812",
+"kind": "tape",
+"name": "Black on silver",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "silver",
+"ink": "black",
+"type": "Standard",
+"heat": 3,
+"source": "L",
+"note": "",
+"alt": []
+},
+{
+"id": "45813",
+"kind": "tape",
+"name": "Black on gold",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "gold",
+"ink": "black",
+"type": "Standard",
+"heat": 5,
+"source": "L",
+"note": "",
+"alt": []
+},
+{
+"id": "53713",
+"kind": "tape",
+"name": "Black on white",
+"group": "24 mm",
+"mm": 24,
+"media": "w68h252",
+"page": [
+68.0,
+null
+],
+"area": [
+8.4,
+30.0,
+51.2
+],
+"colour": "white",
+"ink": "black",
+"type": "Standard",
+"heat": 0,
+"source": "L",
+"note": "",
+"alt": [
+"S0720930"
+]
+},
+{
+"id": "53710",
+"kind": "tape",
+"name": "Black on clear",
+"group": "24 mm",
+"mm": 24,
+"media": "w68h252",
+"page": [
+68.0,
+null
+],
+"area": [
+8.4,
+30.0,
+51.2
+],
+"colour": "clear",
+"ink": "black",
+"type": "Standard",
+"heat": 0,
+"source": "L",
+"note": "",
+"alt": [
+"S0720920"
+]
+},
+{
+"id": "53715",
+"kind": "tape",
+"name": "Red on white",
+"group": "24 mm",
+"mm": 24,
+"media": "w68h252",
+"page": [
+68.0,
+null
+],
+"area": [
+8.4,
+30.0,
+51.2
+],
+"colour": "white",
+"ink": "red",
+"type": "Standard",
+"heat": 12,
+"source": "L",
+"note": "",
+"alt": [
+"S0720950"
+]
+},
+{
+"id": "53716",
+"kind": "tape",
+"name": "Black on blue",
+"group": "24 mm",
+"mm": 24,
+"media": "w68h252",
+"page": [
+68.0,
+null
+],
+"area": [
+8.4,
+30.0,
+51.2
+],
+"colour": "blue",
+"ink": "black",
+"type": "Standard",
+"heat": 1,
+"source": "L",
+"note": "",
+"alt": [
+"S0720960"
+]
+},
+{
+"id": "53717",
+"kind": "tape",
+"name": "Black on red",
+"group": "24 mm",
+"mm": 24,
+"media": "w68h252",
+"page": [
+68.0,
+null
+],
+"area": [
+8.4,
+30.0,
+51.2
+],
+"colour": "red",
+"ink": "black",
+"type": "Standard",
+"heat": 2,
+"source": "L",
+"note": "",
+"alt": [
+"S0720970"
+]
+},
+{
+"id": "53718",
+"kind": "tape",
+"name": "Black on yellow",
+"group": "24 mm",
+"mm": 24,
+"media": "w68h252",
+"page": [
+68.0,
+null
+],
+"area": [
+8.4,
+30.0,
+51.2
+],
+"colour": "yellow",
+"ink": "black",
+"type": "Standard",
+"heat": 4,
+"source": "L",
+"note": "",
+"alt": [
+"S0720980"
+]
+},
+{
+"id": "53719",
+"kind": "tape",
+"name": "Black on green",
+"group": "24 mm",
+"mm": 24,
+"media": "w68h252",
+"page": [
+68.0,
+null
+],
+"area": [
+8.4,
+30.0,
+51.2
+],
+"colour": "green",
+"ink": "black",
+"type": "Standard",
+"heat": 6,
+"source": "L",
+"note": "",
+"alt": [
+"S0720990"
+]
+},
+{
+"id": "53720",
+"kind": "tape",
+"name": "White on clear",
+"group": "24 mm",
+"mm": 24,
+"media": "w68h252",
+"page": [
+68.0,
+null
+],
+"area": [
+8.4,
+30.0,
+51.2
+],
+"colour": "clear",
+"ink": "white",
+"type": "Standard",
+"heat": 9,
+"source": "L",
+"note": "",
+"alt": [
+"S0721000"
+]
+},
+{
+"id": "53721",
+"kind": "tape",
+"name": "White on black",
+"group": "24 mm",
+"mm": 24,
+"media": "w68h252",
+"page": [
+68.0,
+null
+],
+"area": [
+8.4,
+30.0,
+51.2
+],
+"colour": "black",
+"ink": "white",
+"type": "Standard",
+"heat": 10,
+"source": "L",
+"note": "",
+"alt": [
+"S0721010"
+]
+},
+{
+"id": "16957",
+"kind": "tape",
+"name": "Black on white",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "white",
+"ink": "black",
+"type": "Flexible nylon",
+"heat": 0,
+"source": "L",
+"note": "A D1 cassette, but Dymo doesn't name the 450 Duo for it. Try a short label first.",
+"alt": [
+"S0718040"
+]
+},
+{
+"id": "16958",
+"kind": "tape",
+"name": "Black on white",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "white",
+"ink": "black",
+"type": "Flexible nylon",
+"heat": 0,
+"source": "L",
+"note": "A D1 cassette, but Dymo doesn't name the 450 Duo for it. Try a short label first.",
+"alt": []
+},
+{
+"id": "16959",
+"kind": "tape",
+"name": "Black on white",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "white",
+"ink": "black",
+"type": "Permanent polyester",
+"heat": 0,
+"source": "L",
+"note": "A D1 cassette, but Dymo doesn't name the 450 Duo for it. Try a short label first.",
+"alt": [
+"S0718060"
+]
+},
+{
+"id": "16960",
+"kind": "tape",
+"name": "Black on white",
+"group": "19 mm",
+"mm": 19,
+"media": "w55h252",
+"page": [
+54.4,
+null
+],
+"area": [
+7.2,
+30.0,
+40.0
+],
+"colour": "white",
+"ink": "black",
+"type": "Permanent polyester",
+"heat": 0,
+"source": "L",
+"note": "A D1 cassette, but Dymo doesn't name the 450 Duo for it. Try a short label first.",
+"alt": []
+},
+{
+"id": "1978364",
+"kind": "tape",
+"name": "Black on white",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "white",
+"ink": "black",
+"type": "Durable",
+"heat": 0,
+"source": "L",
+"note": "Dymo's guide says the 450 Duo is not compatible with D1 Durable tape.",
+"alt": [],
+"caution": true
+},
+{
+"id": "1978365",
+"kind": "tape",
+"name": "White on black",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "black",
+"ink": "white",
+"type": "Durable",
+"heat": 10,
+"source": "L",
+"note": "Dymo's guide says the 450 Duo is not compatible with D1 Durable tape.",
+"alt": [],
+"caution": true
+},
+{
+"id": "1978366",
+"kind": "tape",
+"name": "White on red",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "red",
+"ink": "white",
+"type": "Durable",
+"heat": 10,
+"source": "L",
+"note": "Dymo's guide says the 450 Duo is not compatible with D1 Durable tape.",
+"alt": [],
+"caution": true
+},
+{
+"id": "1978367",
+"kind": "tape",
+"name": "Black on orange",
+"group": "12 mm",
+"mm": 12,
+"media": "w35h252.1",
+"page": [
+34.4,
+null
+],
+"area": [
+4.4,
+30.0,
+25.6
+],
+"colour": "orange",
+"ink": "black",
+"type": "Durable",
+"heat": 2,
+"source": "L",
+"note": "Dymo's guide says the 450 Duo is not compatible with D1 Durable tape.",
+"alt": [],
+"caution": true
+}
+]
+}

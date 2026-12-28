@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Label Printer</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="app.webmanifest">
+<meta name="theme-color" content="#24574c">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1><img src="icon.svg" alt="" width="28" height="28">Label Printer</h1>
+  <button id="printerState" class="state" type="button" aria-live="polite"><i></i><span>Checking the printer</span></button>
+  <nav>
+    <button id="newBtn" type="button">New</button>
+    <button id="savedBtn" type="button">Saved</button>
+    <button id="settingsBtn" type="button">Settings</button>
+  </nav>
+</header>
+<main>
+  <section class="stage" aria-label="Preview">
+    <div class="mat" id="mat"><div class="piece" id="piece"></div></div>
+    <p class="scale"><span id="sizeText"></span><span id="scaleText"></span></p>
+    <div class="notes" id="notes" role="status"></div>
+  </section>
+  <section class="panel" aria-label="Design">
+    <div id="mediaCard"></div>
+    <div id="layoutRow"></div>
+    <div id="zones"></div>
+    <div id="items"></div>
+    <div class="adders" role="group" aria-label="Add to the label">
+      <button type="button" data-add="text">+ Text</button>
+      <button type="button" data-add="qr">+ QR code</button>
+      <button type="button" data-add="code128">+ Barcode</button>
+    </div>
+  </section>
+</main>
+<footer class="bar">
+  <div class="copies" role="group" aria-label="Copies">
+    <button type="button" id="less" aria-label="One fewer copy">&minus;</button>
+    <input id="copies" type="number" inputmode="numeric" min="1" max="99" value="1" aria-label="Copies">
+    <button type="button" id="more" aria-label="One more copy">+</button>
+  </div>
+  <button type="button" id="saveBtn">Save</button>
+  <button type="button" id="practiceBtn">Practice</button>
+  <button type="button" id="printBtn" class="go">Print</button>
+</footer>
+<div id="toast" class="toast" role="status" hidden></div>
+<dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+<noscript>This page needs JavaScript switched on.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
