@@ -1,4 +1,4 @@
-# rebuild_prompt: Label Printer 1.0.0
+# rebuild_prompt: Label Printer 1.0.1
 
 Build "Label Printer", a web app that designs labels and prints them on a Dymo LabelWriter 450 Duo. One Ubuntu computer (24.04 or later) has the printer on USB and serves the page to every computer and phone on the home network. It must work with the internet down once installed. The finished work is a source folder with tests, an installer and documentation.
 
@@ -57,6 +57,7 @@ Saved designs are one JSON file each in the data folder, written safely. An opti
 - The icon is a white label with two text lines and a marigold dot on mat green.
 - Phone: title and printer status on top, the mat stuck to the top while scrolling, controls below, and a bar fixed at the bottom with copies, Save, Practice and Print. From 900 px wide: the mat fills the left, a 430 px panel sits on the right, and the bar runs along the bottom.
 - Panel, in order: the label card with a drawn thumbnail and Change; Turn, length and top/middle/bottom; same or different for labels with several parts; a card for each text or code; buttons to add text, a QR code or a barcode.
+- Text cards: the words, typeface, bold, italic, left/center/right, and Fit or Set size. When two or more texts use Fit, also Small, Normal and Big to weigh them against each other.
 - The picker has tabs for Labels, D1 tape and Custom size, a search that understands numbers, names and sizes, tape width buttons, and thumbnails drawn from the catalog.
 - Things on the label can be dragged, or moved half a millimeter with the arrow keys.
 - Typing redraws within a moment, with one request at a time. Work in progress survives closing the page.

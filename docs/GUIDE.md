@@ -1,6 +1,6 @@
 # Label Printer: how it works and how to use it
 
-Version 1.0.0
+Version 1.0.1
 
 ## What it is
 
@@ -13,7 +13,7 @@ It's a web page and not a Linux app, because a page works on every device in the
 1. **Pick what's in the printer.** Tap the card with the label's name. Search by part number, name or size, switch to D1 tape, or enter a custom size. The 450 Duo can't tell which roll is loaded, so the page asks before it prints on something different from last time.
 2. **Type.** The label is drawn on a cutting mat where each square is one inch, so you can judge the real size. The dashed line is the area the printer can reach.
 3. **Adjust.**
-   - **Fit** makes the text as big as the label allows. Small, Normal and Big set how pieces of text compare with each other. **Set size** fixes it in points.
+   - **Fit** makes the text as big as the label allows. With two or more texts, Small, Normal and Big set how they compare with each other. **Set size** fixes it in points.
    - **Break long lines to fit** lets long text wrap.
    - **Turn** rotates the design a quarter turn.
    - Drag anything on the label to move it. **Put back** undoes that.
@@ -28,9 +28,9 @@ Labels that come in twos or fours on the roll can carry the same text on each, o
 
 ## Installing
 
-1. Unpack the package: `tar xzf label-printer-1.0.0.tar.gz`
+1. Unpack the package: `tar xzf label-printer-1.0.1.tar.gz`
 2. Plug in the Dymo and switch it on.
-3. Run `sudo bash label-printer-1.0.0/install.sh`
+3. Run `sudo bash label-printer-1.0.1/install.sh`
 4. Open the address it prints.
 
 The installer adds what it needs from Ubuntu (CUPS, Dymo's driver, Pillow), copies the app to `/opt/label-printer`, makes it start with the computer, checks that it answers, and adds the printer. It uses port 8420, or the next free port if something has that one.
@@ -129,4 +129,5 @@ Any program on the network can print by sending a design to `/api/print`, the sa
 
 ## Changes
 
+- **1.0.1:** Small, Normal and Big only show when there are two or more texts to compare, because they did nothing for a single one.
 - **1.0.0:** first version.

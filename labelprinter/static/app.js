@@ -233,7 +233,7 @@ function itemCard(it, n) {
   const lines = Math.min(6, Math.max(2, it.text.split("\n").length));
   const f = cat.fonts[it.font] || { bold: true, italic: true };
   const sizes = it.size === "fit"
-    ? [seg("Text size", [[.6, "Small"], [1, "Normal"], [1.6, "Big"]], it.rel, v => set("rel", v, true)), h("span", { cls: "hint", "data-fits": n })]
+    ? [items.filter(i => i.type === "text" && i.size === "fit").length < 2 ? "" : seg("Text size", [[.6, "Small"], [1, "Normal"], [1.6, "Big"]], it.rel, v => set("rel", v, true)), h("span", { cls: "hint", "data-fits": n })]
     : [h("button", { type: "button", "aria-label": "Smaller", onclick: () => set("size", Math.max(4, it.size - 1), true) }, "\u2212"),
        h("input", { type: "number", inputmode: "decimal", min: 4, max: 500, value: it.size, "aria-label": "Text size in points", style: "width:76px", oninput: e => { const v = +e.target.value; if (v >= 3 && v <= 600) set("size", v); } }), "pt",
        h("button", { type: "button", "aria-label": "Bigger", onclick: () => set("size", Math.min(500, it.size + 1), true) }, "+")];
@@ -245,6 +245,7 @@ function itemCard(it, n) {
       h("button", { type: "button", cls: "tog", "aria-pressed": String(it.italic && f.italic), "aria-label": "Italic", disabled: !f.italic, onclick: () => set("italic", !it.italic, true) }, h("i", {}, "I"))),
     h("div", { cls: "row" }, seg("Line up", [["left", "Left"], ["center", "Center"], ["right", "Right"]], it.align, v => set("align", v, true))),
     h("div", { cls: "row" }, seg("How to size the text", [[true, "Fit"], [false, "Set size"]], it.size === "fit", v => {
+      if (v) it.rel = 1;
       const i = shown?.items.find(i => i.item === n && i.panel === (design.same ? 0 : panel)); set("size", v ? "fit" : Math.max(4, Math.round(i?.pt || 12)), true); }), sizes),
     lengthy(design.media) && !design.media.length_mm ? "" : h("label", { cls: "check" }, h("input", { type: "checkbox", checked: it.wrap, onchange: e => set("wrap", e.target.checked) }), "Break long lines to fit"));
   return card;

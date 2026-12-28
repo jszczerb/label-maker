@@ -68,5 +68,34 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   btn("Saved").click(); await wait(300); assert.match($("#dlg").textContent, /Ring tag/); snap("saved"); $(".saved .nm").click(); await wait(400); assert.match($("#mediaCard").textContent, /30299/); ok("saved label opens");
   btn("Saved").click(); await wait(300); btn("Delete").click(); btn("Really delete").click(); await wait(300); assert.match($("#dlg").textContent, /Nothing saved yet/); ok("deleted");
   btn("Close").click(); btn("Settings").click(); await wait(400); assert.match($("#dlg").textContent, /Practice printer/); snap("settings"); ok("settings open");
+  // the rest of the buttons
+  const change = (el, v) => { el.value = v; el.dispatchEvent(new w.Event("change", { bubbles: true })); };
+  const submit = () => $("#dlg form").dispatchEvent(new w.Event("submit", { cancelable: true, bubbles: true }));
+  const status = async () => (await fetch(base + "/api/status")).json();
+  change($$("#dlg select")[2], "Dark"); change($("#dlg input[type=number]"), "1.5"); await wait(500);
+  { const st = (await status()).settings; assert.equal(st.density, "Dark"); assert.deepEqual(st.nudge_label, [1.5, 0]); ok("darkness and shift are kept"); }
+  btn("Close").click();
+  btn("New").click(); await wait(300); if ($("#dlg").open) btn("Start new").click(); await wait(500); assert.equal($("textarea").value, ""); ok("New clears the label");
+  $("#mediaCard button").click(); btn("Labels").click(); find("30332"); $(".pick").click(); await wait(500); type($("textarea"), "Aa"); await wait(300);
+  const src = () => $("#piece img").src;
+  for (const t of ["Bold", "Italic", "Turn \u21bb"]) { const was = src(); btn(t).click(); await wait(300); assert.notEqual(src(), was, t + " changed nothing"); }
+  btn("Set size").click(); await wait(300); type($("input[aria-label='Text size in points']"), "12"); await wait(300);
+  for (const t of ["Left", "Right", "Top", "Bottom", "Bigger", "Smaller"]) { const was = src(); btn(t).click(); await wait(300); assert.notEqual(src(), was, t + " changed nothing"); }
+  ok("bold, italic, line up, top and bottom, sizes and Turn all change the preview");
+  { const was = src(); change($("select[aria-label=Typeface]"), "Script"); await wait(300); assert.notEqual(src(), was); assert(btn("Italic").disabled); ok("typeface changes, and Italic is off where there isn't one"); }
+  btn("+ Text").click(); type($$("textarea")[1], "second"); await wait(300); assert.equal($$(".grab").length, 2); btn("Move up").click(); await wait(300); assert.equal($("textarea").value, "second");
+  { const b = $$(".item")[1]; [...b.querySelectorAll("button")].find(x => x.textContent === "Fit").click(); await wait(300); const was = src(); btn("Big").click(); await wait(300); assert.notEqual(src(), was); } ok("second text, Move up, and Big against Normal");
+  btn("+ Barcode").click(); type($("input[aria-label='What the code holds']"), "123"); change($("select[aria-label='Kind of code']"), "ean13"); await wait(400);
+  assert.match($("#notes").textContent, /12 or 13 digits/); ok("a wrong barcode number is explained"); $$(".item")[2].querySelector("[aria-label=Remove]").click(); await wait(300);
+  $("#mediaCard button").click(); btn("D1 tape").click(); find("45013"); $(".pick").click(); await wait(500); btn("Set").click(); await wait(400); type($("input[aria-label='Length in inches']"), "4"); await wait(400);
+  assert.match($("#sizeText").textContent, /^4 ×/); ok("tape length can be set");
+  btn("Save").click(); type($("#dlg input"), "One"); submit(); await wait(400); btn("Save").click(); btn("Save as a new one").click(); await wait(400);
+  assert.equal((await (await fetch(base + "/api/designs")).json()).length, 2); ok("Save as a new one keeps both");
+  btn("One fewer copy").click(); assert.equal($("#copies").value, "1");
+  if ((await status()).printers.tape.queue) {
+    btn("Print").click(); await wait(500); assert.match($("#dlg").textContent, /Is this tape in the printer/); btn("Yes, print").click(); await wait(2500);
+    assert.match($("#toast").textContent, /Sent to the printer/); assert.equal((await status()).settings.loaded.tape.id, "45013"); ok("Print asks about the tape, prints and remembers it");
+    btn("Print").click(); await wait(500); assert(!$("#dlg").open); ok("the same tape again prints without asking"); await wait(1500);
+  } else { btn("Print").click(); await wait(500); assert.match($("#toast").textContent, /No Dymo is set up/); ok("Print without a printer says so"); }
   assert.deepEqual(errors, []); ok("no script errors"); w.close(); process.exit(0);
 })().catch(e => { console.error("FAILED", e); process.exit(1); });
